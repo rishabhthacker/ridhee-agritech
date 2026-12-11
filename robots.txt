@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /product_images/_vti_cnf/
+
+Sitemap: https://www.ridheeagritech.com/sitemap.xml
