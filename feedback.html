@@ -1,15 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Feedback – Ridhee Agritech</title>
-<link rel="icon" type="image/png" href="product_images/ridhee_logo.png">
+<title>Client Feedback &amp; Reviews | Ridhee Agritech</title>
+<meta name="description" content="Share your feedback or review about Ridhee Agritech's dehydrated fruits, vegetables, herbs and spice powders.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.ridheeagritech.com/feedback.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ridhee Agritech">
+<meta property="og:title" content="Client Feedback &amp; Reviews | Ridhee Agritech">
+<meta property="og:description" content="Leave a review about our dehydrated vegetable, fruit and herb powders and bulk supply service.">
+<meta property="og:url" content="https://www.ridheeagritech.com/feedback.html">
+<meta property="og:image" content="https://www.ridheeagritech.com/product_images/opt/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Client Feedback | Ridhee Agritech">
+<meta name="twitter:description" content="Share your experience with Ridhee Agritech's dehydrated food ingredients.">
+<meta name="twitter:image" content="https://www.ridheeagritech.com/product_images/opt/og-image.jpg">
+<link rel="icon" type="image/png" href="product_images/opt/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T6XM7NRE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J0T6XM7NRE');
+</script>
 </head>
 <body>
 
@@ -27,7 +48,7 @@
 <nav>
   <a class="nav-logo" href="index.html">
     <div class="nav-logo-icon">
-      <img src="product_images/ridhee_logo2.png" alt="Ridhee Agritech Logo" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+      <img src="product_images/opt/ridhee_logo2.webp" alt="Ridhee Agritech Logo" width="160" height="155" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
     </div>
     <div>
       <span class="nav-logo-text">Ridhee Agritech</span>
@@ -43,11 +64,12 @@
     <li><a href="contact.html" data-page="contact.html">Contact</a></li>
   </ul>
   <a class="nav-cta" href="contact.html">Get Quote</a>
-  <div class="hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')">
+  <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobile()">
     <span></span><span></span><span></span>
-  </div>
+  </button>
 </nav>
 
+<main>
 <!-- ══════════════ FEEDBACK HERO ══════════════ -->
 <div class="feedback-hero">
   <div style="max-width:1200px;margin:0 auto">
@@ -62,29 +84,29 @@
   <div class="feedback-form-wrap">
     <div id="feedbackFormWrap">
       <div class="form-group">
-        <label>Your Name</label>
+        <label for="fb_name">Your Name</label>
         <input type="text" id="fb_name" placeholder="e.g. Rajesh Kumar">
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Your Company</label>
+          <label for="fb_company">Your Company</label>
           <input type="text" id="fb_company" placeholder="Company name">
         </div>
         <div class="form-group">
-          <label>Product Used</label>
+          <label for="fb_product">Product Used</label>
           <input type="text" id="fb_product" placeholder="e.g. Onion Powder">
         </div>
       </div>
 
       <div class="form-group">
-        <label>Your Review</label>
+        <label for="fb_review">Your Review</label>
         <textarea id="fb_review" rows="5" placeholder="Tell us about your experience with our product and service…"></textarea>
       </div>
-      <button class="feedback-submit" id="feedbackSubmitBtn" onclick="submitFeedback()">Submit Review</button>
+      <button type="button" class="feedback-submit" id="feedbackSubmitBtn" onclick="submitFeedback()">Submit Review</button>
     </div>
     <div id="feedbackSuccess" style="display:none;text-align:center;padding:60px 0">
-      <div style="font-size:3rem;margin-bottom:12px">🎉</div>
-      <h4 style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--green-deep)">Thank You!</h4>
+      <div style="font-size:3rem;margin-bottom:12px" aria-hidden="true">🎉</div>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--green-deep)">Thank You!</h2>
       <p style="color:var(--text-light);margin-top:8px">Your review has been received. We appreciate your feedback.</p>
     </div>
   </div>
@@ -92,7 +114,7 @@
 
 <script>
 async function submitFeedback() {
-  const ACCESS_KEY = '5b328f8c-7610-488b-b23c-9617efb01000'; // ← Paste your key from web3forms.com
+  const ACCESS_KEY = '5b328f8c-7610-488b-b23c-9617efb01000';
 
   const name    = document.getElementById('fb_name').value.trim();
   const company = document.getElementById('fb_company').value.trim();
@@ -126,6 +148,9 @@ async function submitFeedback() {
     });
     const data = await res.json();
     if (data.success) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'submit_feedback', { event_category: 'engagement', product: product || 'unspecified' });
+      }
       document.getElementById('feedbackFormWrap').style.display = 'none';
       document.getElementById('feedbackSuccess').style.display  = 'block';
     } else {
@@ -140,27 +165,44 @@ async function submitFeedback() {
   }
 }
 </script>
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-grid">
     <div class="footer-brand">
       <div class="logo-text">Ridhee Agritech</div>
-      <div class="logo-sub">Agro Food Processing & Dehydration Unit</div>
+      <div class="logo-sub">Agro Food Processing &amp; Dehydration Unit</div>
       <p>Pure, natural, preservative-free dehydrated produce from Gujarat.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/ridheeagritech?fqnt=bHd6NmZ0ZnVpbHBy" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on Instagram">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ridhee-agritech-71b874409/" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on LinkedIn">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+      </div>
     </div>
-    <div class="footer-col"><h4>Pages</h4><ul>
+    <div class="footer-col"><h2>Pages</h2><ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="products.html">Products</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul></div>
-    <div class="footer-col"><h4>Contact</h4><ul>
-      <li><a>274-B, GIDC, Anjar-Kachchh</a></li>
+    <div class="footer-col"><h2>Contact</h2><ul>
+      <li><span>274-B, GIDC, Anjar-Kachchh</span></li>
       <li><a href="tel:+918460042769">+91 8460042769</a></li>
       <li><a href="mailto:ridheeagritech@zohomail.in">ridheeagritech@zohomail.in</a></li>
     </ul></div>
-    <div class="footer-col"><h4>Quick Links</h4><ul>
+    <div class="footer-col"><h2>Quick Links</h2><ul>
       <li><a href="certifications.html">Certifications</a></li>
       <li><a href="feedback.html">Feedback</a></li>
       <li><a href="contact.html">Get Quote</a></li>
@@ -172,6 +214,6 @@ async function submitFeedback() {
   </div>
 </footer>
 
-<script src="nav.js"></script>
+<script src="nav.js" defer></script>
 </body>
 </html>
