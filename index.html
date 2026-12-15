@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T6XM7NRE"></script>
 <script>
@@ -95,61 +95,121 @@
 
 <main>
 <!-- ══════════════ HERO ══════════════ -->
-<div id="home-hero">
+<section id="home-hero" aria-label="Ridhee Agritech Hero Showcase">
   <div class="hero-bg"></div>
   <div class="hero-pattern"></div>
   <div class="hero-orb hero-orb-1"></div>
   <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-frame-line" aria-hidden="true"></div>
+
   <div class="hero-content">
-    <div>
-      <div class="hero-badge animate-fadeup">Pure · Natural · Consistent</div>
+    <div class="hero-copy">
+      <div class="hero-badge animate-fadeup">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        Pure · Natural · Export Ready
+      </div>
       <h1 class="hero-title animate-fadeup delay-1">
         Nature's Best,<br><em>Preserved</em><br>for the World
       </h1>
-      <p class="hero-sub animate-fadeup delay-2">Premium dehydrated fruits, vegetables &amp; herbs — crafted at Anjar-Kachchh with zero preservatives and export-grade quality standards.</p>
+      <p class="hero-sub animate-fadeup delay-2">
+        Premium dehydrated fruits, vegetables &amp; herbs — crafted in Anjar–Kachchh with zero preservatives, custom 50–300 mesh milling, and export-grade quality standards.
+      </p>
       <div class="hero-btns animate-fadeup delay-3">
         <a class="btn-primary" href="products.html">Explore Products</a>
         <a class="btn-outline" href="contact.html">Request Sample</a>
       </div>
-      <div class="hero-stats animate-fadeup delay-4">
-        <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Products</div></div>
-        <div class="stat"><div class="stat-num">0</div><div class="stat-label">Preservatives</div></div>
+      <div class="hero-stats animate-fadeup delay-4" aria-label="Key quality highlights">
+        <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Varieties</div></div>
+        <div class="stat"><div class="stat-num">0%</div><div class="stat-label">Preservatives</div></div>
         <div class="stat"><div class="stat-num">FSSAI</div><div class="stat-label">Licensed</div></div>
-        <div class="stat"><div class="stat-num">304</div><div class="stat-label">SS Grade</div></div>
+        <div class="stat"><div class="stat-num">SS 304</div><div class="stat-label">Food Grade</div></div>
       </div>
     </div>
-    <div class="hero-visual animate-fadeup delay-2">
-      <div class="hero-card">
-        <img class="hero-card-img" src="product_images/opt/IMG_1331.webp" alt="Dehydrated Vegetables in powder, flakes and slices" width="640" height="358" fetchpriority="high" decoding="async">
-        <div class="hero-card-body">
-          <h2>Dehydrated Vegetables</h2>
-          <p>Onion, Garlic, Tomato, Beetroot &amp; more — multiple cuts &amp; grades</p>
+
+    <div class="hero-visual animate-fadeup delay-2" id="heroStage">
+      <div class="hero-spotlight">
+        <div class="hero-stage-seal">
+          <span class="hero-seal-dot" aria-hidden="true"></span>
+          Lab Tested · Zero Additives
+        </div>
+
+        <div class="hero-stage-media">
+          <img
+            id="heroStageImg"
+            class="hero-stage-img"
+            src="product_images/opt/IMG_1331.webp"
+            alt="Dehydrated Vegetables in powder, flakes and slices"
+            width="640"
+            height="358"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <div class="hero-stage-vignette" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-stage-caption">
+          <div class="hero-stage-caption-text">
+            <span class="hero-stage-eyebrow" id="heroStageTag">01 · Core Range</span>
+            <h2 id="heroStageTitle">Dehydrated Vegetables</h2>
+            <p id="heroStageDesc">Onion, Garlic, Tomato, Beetroot &amp; more — multiple cuts, flakes &amp; custom mesh grades.</p>
+          </div>
+          <a class="hero-stage-link" href="products.html" aria-label="View full product range">
+            <span>View Range</span>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
         </div>
       </div>
-      <div class="hero-card">
-        <img class="hero-card-img" src="product_images/opt/IMG_1332.webp" alt="Dehydrated Fruits slices and powder" width="640" height="358" decoding="async">
-        <div class="hero-card-body">
-          <h2>Dehydrated Fruits</h2>
-          <p>Mango, Amla, Pineapple, Guava — slices, powder &amp; more</p>
-        </div>
-      </div>
-      <div class="hero-card">
-        <img class="hero-card-img" src="product_images/opt/IMG_1338.webp" alt="Natural Herbs and Spice Powders" width="640" height="358" decoding="async">
-        <div class="hero-card-body">
-          <h2>Herbs &amp; Spice Powders</h2>
-          <p>Ginger, Fenugreek, Spinach — pure &amp; natural blends</p>
-        </div>
-      </div>
-      <div class="hero-card">
-        <img class="hero-card-img" src="product_images/opt/bulk_oem.webp" alt="Bulk and OEM Export Packaging Supply" width="640" height="565" decoding="async">
-        <div class="hero-card-body">
-          <h2>Bulk &amp; OEM Supply</h2>
-          <p>200g to 25kg packs, private label &amp; export-ready packaging</p>
-        </div>
+
+      <div class="hero-stage-tabs" role="tablist" aria-label="Featured product categories">
+        <button type="button" class="hero-stage-tab active" role="tab" aria-selected="true"
+          data-index="0"
+          data-img="product_images/opt/IMG_1331.webp"
+          data-alt="Dehydrated Vegetables in powder, flakes and slices"
+          data-tag="01 · Core Range"
+          data-title="Dehydrated Vegetables"
+          data-desc="Onion, Garlic, Tomato, Beetroot &amp; more — multiple cuts, flakes &amp; custom mesh grades.">
+          <span class="tab-num">01</span>
+          <span class="tab-label">Vegetables</span>
+        </button>
+        <button type="button" class="hero-stage-tab" role="tab" aria-selected="false"
+          data-index="1"
+          data-img="product_images/opt/IMG_1332.webp"
+          data-alt="Dehydrated Fruits slices and powder"
+          data-tag="02 · Tropical &amp; Orchard"
+          data-title="Dehydrated Fruits"
+          data-desc="Mango, Banana, Guava, Pomegranate &amp; Jamun — rich natural colour and aroma.">
+          <span class="tab-num">02</span>
+          <span class="tab-label">Fruits</span>
+        </button>
+        <button type="button" class="hero-stage-tab" role="tab" aria-selected="false"
+          data-index="2"
+          data-img="product_images/opt/IMG_1338.webp"
+          data-alt="Natural Herbs and Spice Powders"
+          data-tag="03 · Botanicals"
+          data-title="Herbs &amp; Spice Powders"
+          data-desc="Moringa, Turmeric, Ginger &amp; Tulsi — low-temperature dried for peak potency.">
+          <span class="tab-num">03</span>
+          <span class="tab-label">Herbs &amp; Spices</span>
+        </button>
+        <button type="button" class="hero-stage-tab" role="tab" aria-selected="false"
+          data-index="3"
+          data-img="product_images/opt/bulk_oem.webp"
+          data-alt="Bulk and OEM Export Packaging Supply"
+          data-tag="04 · B2B &amp; Export"
+          data-title="Bulk &amp; OEM Supply"
+          data-desc="200g to 25kg moisture-barrier packs, private label &amp; export-ready logistics.">
+          <span class="tab-num">04</span>
+          <span class="tab-label">Bulk &amp; OEM</span>
+        </button>
       </div>
     </div>
   </div>
-</div>
+
+  <!-- <div class="scroll-ind" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div> -->
+</section>
 
 <!-- Feature Strip -->
 <div class="feature-strip">
@@ -160,48 +220,109 @@
   <div class="feature-item"><div class="feature-dot"></div>Custom Grades &amp; Mesh</div>
 </div>
 
-<!-- Products Preview -->
-<section>
-  <div class="section-label">Our Products</div>
-  <h2 class="section-title">From Farm to <em>Formulation</em></h2>
-  <div class="divider"></div>
-  <div class="products-grid">
-    <a class="product-card" href="products.html">
-      <div class="product-card-img"><img src="product_images/opt/PINK_ONION_POWDER.webp" alt="Dehydrated Pink Onion Powder and Flakes" width="640" height="853" loading="lazy" decoding="async"></div>
-      <div class="product-card-body">
-        <h3>Dehydrated Onion</h3>
-        <p>Slices, flakes, chopped &amp; powder form. Consistent pungency and colour.</p>
-        <span class="product-tag">Vegetable</span>
+<!-- Products Carousel -->
+<section class="carousel-section" aria-label="Featured Products Carousel">
+  <div class="carousel-header">
+    <div>
+      <div class="section-label">Our Products</div>
+      <h2 class="section-title">From Farm to <em>Formulation</em></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="carousel-controls">
+      <span class="carousel-counter" id="carouselCounter" aria-live="polite">01 / 07</span>
+      <div class="carousel-arrows">
+        <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Previous products">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="carousel-btn" id="carouselNext" aria-label="Next products">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
       </div>
-    </a>
-    <a class="product-card" href="products.html">
-      <div class="product-card-img"><img src="product_images/opt/GARLIC_POWDER_A.webp" alt="Dehydrated Garlic Powder and Granules" width="640" height="853" loading="lazy" decoding="async"></div>
-      <div class="product-card-body">
-        <h3>Dehydrated Garlic</h3>
-        <p>Flakes, granules and powder — robust flavour, zero additives.</p>
-        <span class="product-tag">Vegetable</span>
-      </div>
-    </a>
-    <a class="product-card" href="products.html">
-      <div class="product-card-img"><img src="product_images/opt/MANGO_POWDER.webp" alt="Dehydrated Mango Powder and Slices" width="640" height="853" loading="lazy" decoding="async"></div>
-      <div class="product-card-body">
-        <h3>Mango Products</h3>
-        <p>Dried slices, aampapad &amp; powder from premium Kesar &amp; Alphonso varieties.</p>
-        <span class="product-tag">Fruit</span>
-      </div>
-    </a>
-    <a class="product-card" href="products.html">
-      <div class="product-card-img"><img src="product_images/opt/beetroot_powder.webp" alt="Natural Dehydrated Beetroot Powder" width="640" height="853" loading="lazy" decoding="async"></div>
-      <div class="product-card-body">
-        <h3>Beetroot</h3>
-        <p>Vibrant slices and fine powder — ideal for nutraceuticals and food colouring.</p>
-        <span class="product-tag">Vegetable</span>
-      </div>
-    </a>
+    </div>
   </div>
 
-  <div style="text-align:center;margin-top:40px">
-    <a class="btn-primary" href="products.html">View All Products</a>
+  <div class="product-carousel" id="productCarousel" role="region" aria-roledescription="carousel" aria-label="Signature Dehydrated Products">
+    <div class="carousel-viewport">
+      <div class="carousel-track" id="carouselTrack">
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/PINK_ONION_POWDER.webp" alt="Dehydrated Pink Onion Powder and Flakes" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Dehydrated Pink Onion</h3>
+            <p>Slices, flakes, chopped &amp; powder form. Consistent pungency and colour.</p>
+            <span class="product-tag">Vegetable</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/GARLIC_POWDER_A.webp" alt="Dehydrated Garlic Powder and Granules" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Dehydrated Garlic</h3>
+            <p>Flakes, granules and powder — robust flavour, zero additives.</p>
+            <span class="product-tag">Vegetable</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/MANGO_POWDER.webp" alt="Dehydrated Mango Powder and Slices" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Mango Products</h3>
+            <p>Dried slices, aampapad &amp; powder from premium Kesar &amp; Alphonso varieties.</p>
+            <span class="product-tag">Fruit</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/beetroot_powder.webp" alt="Natural Dehydrated Beetroot Powder" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Beetroot</h3>
+            <p>Vibrant slices and fine powder — ideal for nutraceuticals and food colouring.</p>
+            <span class="product-tag">Vegetable</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/TOMATO_POWDER.webp" alt="Dehydrated Tomato Powder and Slices" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Dehydrated Tomato</h3>
+            <p>Slices and fine powder crafted for sauces, soups, and savoury seasonings.</p>
+            <span class="product-tag">Vegetable</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/Moringa_powder.webp" alt="Pure Dehydrated Moringa Leaf Powder" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Moringa Leaf</h3>
+            <p>Shade-dried, bright green powder tailored for nutraceutical &amp; health blends.</p>
+            <span class="product-tag">Herb</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/pomgranate_powder.webp" alt="Dehydrated Pomegranate Arils and Powder" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Pomegranate</h3>
+            <p>Dried arils &amp; antioxidant-rich powder for beverages and Ayurvedic lines.</p>
+            <span class="product-tag">Fruit</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/green_chilli_powder.webp" alt="Dehydrated Green Chilli Powder and Flakes" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Green Chilli</h3>
+            <p>Sharp heat and fresh aroma in uniform flakes &amp; custom-mesh powder.</p>
+            <span class="product-tag">Vegetable</span>
+          </div>
+        </a>
+        <a class="product-card carousel-slide" href="products.html">
+          <div class="product-card-img"><img src="product_images/opt/Turmeric_powder.webp" alt="Pure Dehydrated Turmeric Powder" width="480" height="640" loading="lazy" decoding="async"></div>
+          <div class="product-card-body">
+            <h3>Turmeric</h3>
+            <p>High-curcumin slices and powder for spice blends, cosmetics &amp; wellness.</p>
+            <span class="product-tag">Spices</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="carousel-footer">
+      <div class="carousel-dots" id="carouselDots" role="group" aria-label="Carousel slide pagination"></div>
+      <a class="btn-primary" href="products.html">View All Products</a>
+    </div>
   </div>
 </section>
 
@@ -351,6 +472,6 @@
   </div>
 </footer>
 
-<script src="nav.js?v=3" defer></script>
+<script src="nav.js?v=4" defer></script>
 </body>
 </html>
