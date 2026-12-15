@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dehydrated Vegetable, Fruit &amp; Herb Products | Ridhee Agritech</title>
-<meta name="description" content="Explore 18+ dehydrated vegetables, fruits, herbs and spice powders from Ridhee Agritech — Onion, Garlic, Tomato, Beetroot, Mango, Moringa, Turmeric in bulk &amp; OEM packs.">
+<meta name="description" content="Explore 25+ dehydrated vegetables, fruits, herbs and spice powders from Ridhee Agritech — Onion, Garlic, Tomato, Spinach, Cabbage, Capsicum, Dragon Fruit, Moringa, Raw Banana in bulk &amp; OEM packs.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.ridheeagritech.com/products.html">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://www.ridheeagritech.com/product_images/opt/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dehydrated Products Range | Ridhee Agritech">
-<meta name="twitter:description" content="18+ dehydrated vegetables, fruits, herbs &amp; spice powders in 200g to 25kg bulk &amp; export packs.">
+<meta name="twitter:description" content="25+ dehydrated vegetables, fruits, herbs &amp; spice powders in 200g to 25kg bulk &amp; export packs.">
 <meta name="twitter:image" content="https://www.ridheeagritech.com/product_images/opt/og-image.jpg">
 <link rel="icon" type="image/png" href="product_images/opt/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,6 +23,138 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="styles.css?v=4">
+
+<!--
+  RESPONSIVE LAYER
+  Replaces the old inline styles. Loaded after styles.css so it can override
+  fixed paddings/widths. You can also move this block into styles.css.
+-->
+<style>
+  /* Safety nets */
+  html { -webkit-text-size-adjust: 100%; }
+  img, svg, video { max-width: 100%; height: auto; }
+  body { overflow-x: hidden; }
+
+  /* Hero */
+  .products-hero .hero-inner { max-width: 1200px; margin: 0 auto; }
+  .products-hero .hero-sub {
+    color: rgba(249,244,236,0.84);
+    font-size: clamp(14px, 1.6vw, 16px);
+    margin-top: 16px;
+    max-width: 500px;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  .products-hero .section-title { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.1; }
+  .products-hero .gold-em { color: var(--gold-light); }
+
+  /* Product section wrapper (was inline padding:0 60px) */
+  .products-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 clamp(16px, 5vw, 60px);
+  }
+
+  /* Filter tabs: wrap on tablets, horizontal scroll on phones */
+  .filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .filter-tab { white-space: nowrap; }
+
+  /* Product grid: fluid columns, no breakpoints needed */
+  .products-full-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: clamp(16px, 2.5vw, 28px);
+  }
+  .products-full-grid img { width: 100%; height: auto; display: block; }
+
+  /* Packaging section (was inline padding:60px; margin-top:80px) */
+  .packaging {
+    background: var(--cream-dark);
+    margin-top: clamp(40px, 8vw, 80px);
+    padding: clamp(32px, 6vw, 60px) clamp(16px, 5vw, 60px);
+  }
+  .packaging-inner { max-width: 1200px; margin: 0 auto; }
+  .packaging .section-title { font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.15; }
+
+  .pack-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: clamp(12px, 2vw, 20px);
+    margin-top: 32px;
+  }
+  .pack-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: clamp(18px, 3vw, 28px) 16px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(30,58,47,0.06);
+  }
+  .pack-card .pack-size {
+    font-size: clamp(1.3rem, 3vw, 1.6rem);
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--green-deep);
+    font-weight: 600;
+  }
+  .pack-card .pack-label {
+    font-size: 11px;
+    color: var(--text-light);
+    letter-spacing: 1px;
+    margin-top: 4px;
+  }
+  .pack-card.pack-export { background: var(--green-deep); box-shadow: none; }
+  .pack-card.pack-export .pack-size { color: var(--gold-light); }
+  .pack-card.pack-export .pack-label { color: rgba(249,244,236,0.78); }
+
+  .pack-note {
+    margin-top: 24px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-light);
+  }
+
+  /* Tablets */
+  @media (max-width: 900px) {
+    .footer-grid { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
+    .footer-brand { grid-column: 1 / -1; }
+  }
+
+  /* Phones */
+  @media (max-width: 600px) {
+    /* Filters scroll sideways instead of stacking into many rows */
+    .filter-tabs {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding-bottom: 6px;
+    }
+    .filter-tabs::-webkit-scrollbar { display: none; }
+    .filter-tab { flex: 0 0 auto; }
+
+    .pack-list { grid-template-columns: repeat(2, 1fr); }
+    .pack-card.pack-export { grid-column: 1 / -1; }
+
+    .footer-grid { grid-template-columns: 1fr !important; }
+    .footer-bottom {
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+    }
+  }
+
+  /* Touch targets and motion preferences */
+  @media (hover: none) {
+    .filter-tab, .nav-cta { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T6XM7NRE"></script>
 <script>
@@ -72,15 +204,15 @@
 <main>
 <!-- ══════════════ PRODUCTS HERO ══════════════ -->
 <div class="products-hero">
-  <div style="max-width:1200px;margin:0 auto">
+  <div class="hero-inner">
     <div class="section-label">Our Range</div>
-    <h1 class="section-title">Nature, <em style="color:var(--gold-light)">Concentrated</em></h1>
-    <p style="color:rgba(249,244,236,0.84);font-size:16px;margin-top:16px;max-width:500px;font-weight:300">Premium dehydrated fruits, vegetables and herbs in multiple forms — powder, slices, flakes, chips and more.</p>
+    <h1 class="section-title">Nature, <em class="gold-em">Concentrated</em></h1>
+    <p class="hero-sub">Premium dehydrated fruits, vegetables and herbs in multiple forms — powder, slices, flakes, chips and more.</p>
   </div>
 </div>
 
 <!-- Product Grid with Filters -->
-<div style="max-width:1200px;margin:0 auto;padding:0 60px">
+<div class="products-wrap">
   <div class="filter-tabs" id="filterTabs">
     <button type="button" class="filter-tab active" onclick="filterProducts('all',this)">All Products</button>
     <button type="button" class="filter-tab" onclick="filterProducts('vegetable',this)">Vegetables</button>
@@ -91,19 +223,19 @@
 </div>
 
 <!-- Packaging -->
-<div style="background:var(--cream-dark);margin-top:80px;padding:60px">
-  <div style="max-width:1200px;margin:0 auto">
+<div class="packaging">
+  <div class="packaging-inner">
     <div class="section-label">Packaging</div>
     <h2 class="section-title">Flexible <em>Packaging Options</em></h2>
     <div class="divider"></div>
-    <div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:32px">
-      <div style="background:var(--white);border-radius:12px;padding:28px 24px;min-width:120px;text-align:center;box-shadow:0 2px 12px rgba(30,58,47,0.06)"><div style="font-size:1.6rem;font-family:'Cormorant Garamond',serif;color:var(--green-deep);font-weight:600">200g</div><div style="font-size:11px;color:var(--text-light);letter-spacing:1px;margin-top:4px">RETAIL</div></div>
-      <div style="background:var(--white);border-radius:12px;padding:28px 24px;min-width:120px;text-align:center;box-shadow:0 2px 12px rgba(30,58,47,0.06)"><div style="font-size:1.6rem;font-family:'Cormorant Garamond',serif;color:var(--green-deep);font-weight:600">1 Kg</div><div style="font-size:11px;color:var(--text-light);letter-spacing:1px;margin-top:4px">STANDARD</div></div>
-      <div style="background:var(--white);border-radius:12px;padding:28px 24px;min-width:120px;text-align:center;box-shadow:0 2px 12px rgba(30,58,47,0.06)"><div style="font-size:1.6rem;font-family:'Cormorant Garamond',serif;color:var(--green-deep);font-weight:600">2 Kg</div><div style="font-size:11px;color:var(--text-light);letter-spacing:1px;margin-top:4px">MEDIUM</div></div>
-      <div style="background:var(--white);border-radius:12px;padding:28px 24px;min-width:120px;text-align:center;box-shadow:0 2px 12px rgba(30,58,47,0.06)"><div style="font-size:1.6rem;font-family:'Cormorant Garamond',serif;color:var(--green-deep);font-weight:600">5 Kg</div><div style="font-size:11px;color:var(--text-light);letter-spacing:1px;margin-top:4px">BULK</div></div>
-      <div style="background:var(--green-deep);border-radius:12px;padding:28px 24px;min-width:120px;text-align:center"><div style="font-size:1.6rem;font-family:'Cormorant Garamond',serif;color:var(--gold-light);font-weight:600">25 Kg</div><div style="font-size:11px;color:rgba(249,244,236,0.78);letter-spacing:1px;margin-top:4px">EXPORT</div></div>
+    <div class="pack-list">
+      <div class="pack-card"><div class="pack-size">200g</div><div class="pack-label">RETAIL</div></div>
+      <div class="pack-card"><div class="pack-size">1 Kg</div><div class="pack-label">STANDARD</div></div>
+      <div class="pack-card"><div class="pack-size">2 Kg</div><div class="pack-label">MEDIUM</div></div>
+      <div class="pack-card"><div class="pack-size">5 Kg</div><div class="pack-label">BULK</div></div>
+      <div class="pack-card pack-export"><div class="pack-size">25 Kg</div><div class="pack-label">EXPORT</div></div>
     </div>
-    <p style="margin-top:24px;font-size:13px;color:var(--text-light)">Available in Food Grade Poly Bags · Airtight Packaging · Multi-layer Laminated Pouches</p>
+    <p class="pack-note">Available in Food Grade Poly Bags · Airtight Packaging · Multi-layer Laminated Pouches</p>
   </div>
 </div>
 </main>
@@ -155,6 +287,6 @@
   </div>
 </footer>
 
-<script src="nav.js?v=3" defer></script>
+<script src="nav.js?v=4" defer></script>
 </body>
 </html>
