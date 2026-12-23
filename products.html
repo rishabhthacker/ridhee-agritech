@@ -22,134 +22,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=28">
 
-<!--
-  RESPONSIVE LAYER
-  Replaces the old inline styles. Loaded after styles.css so it can override
-  fixed paddings/widths. You can also move this block into styles.css.
--->
 <style>
-  /* Safety nets */
   html { -webkit-text-size-adjust: 100%; }
-  img, svg, video { max-width: 100%; height: auto; }
-  body { overflow-x: hidden; }
-
-  /* Hero */
-  .products-hero .hero-inner { max-width: 1200px; margin: 0 auto; }
-  .products-hero .hero-sub {
-    color: rgba(249,244,236,0.84);
-    font-size: clamp(14px, 1.6vw, 16px);
-    margin-top: 16px;
-    max-width: 500px;
-    font-weight: 300;
-    line-height: 1.6;
-  }
-  .products-hero .section-title { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.1; }
-  .products-hero .gold-em { color: var(--gold-light); }
-
-  /* Product section wrapper (was inline padding:0 60px) */
-  .products-wrap {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 clamp(16px, 5vw, 60px);
-  }
-
-  /* Filter tabs: wrap on tablets, horizontal scroll on phones */
-  .filter-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .filter-tab { white-space: nowrap; }
-
-  /* Product grid: fluid columns, no breakpoints needed */
-  .products-full-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
-    gap: clamp(16px, 2.5vw, 28px);
-  }
-  .products-full-grid img { width: 100%; height: auto; display: block; }
-
-  /* Packaging section (was inline padding:60px; margin-top:80px) */
-  .packaging {
-    background: var(--cream-dark);
-    margin-top: clamp(40px, 8vw, 80px);
-    padding: clamp(32px, 6vw, 60px) clamp(16px, 5vw, 60px);
-  }
-  .packaging-inner { max-width: 1200px; margin: 0 auto; }
-  .packaging .section-title { font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.15; }
-
-  .pack-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
-    gap: clamp(12px, 2vw, 20px);
-    margin-top: 32px;
-  }
-  .pack-card {
-    background: var(--white);
-    border-radius: 12px;
-    padding: clamp(18px, 3vw, 28px) 16px;
-    text-align: center;
-    box-shadow: 0 2px 12px rgba(30,58,47,0.06);
-  }
-  .pack-card .pack-size {
-    font-size: clamp(1.3rem, 3vw, 1.6rem);
-    font-family: 'Cormorant Garamond', serif;
-    color: var(--green-deep);
-    font-weight: 600;
-  }
-  .pack-card .pack-label {
-    font-size: 11px;
-    color: var(--text-light);
-    letter-spacing: 1px;
-    margin-top: 4px;
-  }
-  .pack-card.pack-export { background: var(--green-deep); box-shadow: none; }
-  .pack-card.pack-export .pack-size { color: var(--gold-light); }
-  .pack-card.pack-export .pack-label { color: rgba(249,244,236,0.78); }
-
-  .pack-note {
-    margin-top: 24px;
-    font-size: 13px;
-    line-height: 1.6;
-    color: var(--text-light);
-  }
-
-  /* Tablets */
-  @media (max-width: 900px) {
-    .footer-grid { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
-    .footer-brand { grid-column: 1 / -1; }
-  }
-
-  /* Phones */
-  @media (max-width: 600px) {
-    /* Filters scroll sideways instead of stacking into many rows */
-    .filter-tabs {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-      padding-bottom: 6px;
-    }
-    .filter-tabs::-webkit-scrollbar { display: none; }
-    .filter-tab { flex: 0 0 auto; }
-
-    .pack-list { grid-template-columns: repeat(2, 1fr); }
-    .pack-card.pack-export { grid-column: 1 / -1; }
-
-    .footer-grid { grid-template-columns: 1fr !important; }
-    .footer-bottom {
-      flex-direction: column;
-      gap: 8px;
-      text-align: center;
-    }
-  }
-
-  /* Touch targets and motion preferences */
-  @media (hover: none) {
-    .filter-tab, .nav-cta { min-height: 44px; }
-  }
+  :where(img, svg, video) { max-width: 100%; height: auto; }
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   }
@@ -166,60 +43,82 @@
 </head>
 <body>
 
-<!-- Mobile Menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" onclick="closeMobile()">Home</a>
-  <a href="about.html" onclick="closeMobile()">About</a>
-  <a href="products.html" onclick="closeMobile()">Products</a>
-  <a href="certifications.html" onclick="closeMobile()">Certifications</a>
-  <a href="feedback.html" onclick="closeMobile()">Feedback</a>
-  <a href="contact.html" onclick="closeMobile()">Contact</a>
-</div>
-
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="index.html">
-    <div class="nav-logo-icon">
-      <img src="product_images/opt/ridhee_logo2.webp" alt="Ridhee Agritech Logo" width="160" height="155" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
-    </div>
-    <div>
-      <span class="nav-logo-text">Ridhee Agritech</span>
-      <span class="nav-logo-sub">Agro Food Processing</span>
-    </div>
-  </a>
-  <ul class="nav-links">
-    <li><a href="index.html" data-page="index.html">Home</a></li>
-    <li><a href="about.html" data-page="about.html">About</a></li>
-    <li><a href="products.html" data-page="products.html">Products</a></li>
-    <li><a href="certifications.html" data-page="certifications.html">Certifications</a></li>
-    <li><a href="feedback.html" data-page="feedback.html">Feedback</a></li>
-    <li><a href="contact.html" data-page="contact.html">Contact</a></li>
-  </ul>
-  <a class="nav-cta" href="contact.html">Get Quote</a>
-  <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobile()">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<div id="site-header"></div>
+<script src="header.js?v=1"></script>
 
 <main>
 <!-- ══════════════ PRODUCTS HERO ══════════════ -->
 <div class="products-hero">
   <div class="hero-inner">
-    <div class="section-label">Our Range</div>
+    <div class="section-label">Ridhee Agritech Catalogue</div>
     <h1 class="section-title">Nature, <em class="gold-em">Concentrated</em></h1>
-    <p class="hero-sub">Premium dehydrated fruits, vegetables and herbs in multiple forms — powder, slices, flakes, chips and more.</p>
+    <p class="hero-sub">Explore our full range of dehydrated vegetables, fruits, herbs &amp; spices in signature moisture-barrier packaging. Tap available form chips on any card to preview packaging variants.</p>
+    <div class="products-hero-pills" aria-label="Catalogue highlights">
+      <span><strong>27</strong> Varieties</span>
+      <span><strong>0%</strong> Preservatives</span>
+      <span><strong>200g – 25Kg</strong> Bulk &amp; OEM</span>
+      <span><strong>FSSAI &amp; GMP</strong> Compliant</span>
+    </div>
   </div>
 </div>
 
-<!-- Product Grid with Filters -->
+<!-- Product Grid with Filters & Search -->
 <div class="products-wrap">
-  <div class="filter-tabs" id="filterTabs">
-    <button type="button" class="filter-tab active" onclick="filterProducts('all',this)">All Products</button>
-    <button type="button" class="filter-tab" onclick="filterProducts('vegetable',this)">Vegetables</button>
-    <button type="button" class="filter-tab" onclick="filterProducts('fruit',this)">Fruits</button>
-    <button type="button" class="filter-tab" onclick="filterProducts('herb',this)">Herbs &amp; Spices</button>
+  <div class="products-toolbar">
+    <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter products by category">
+      <button type="button" class="filter-tab active" data-filter="all" onclick="filterProducts('all',this)">All <span class="tab-count" id="countAll"></span></button>
+      <button type="button" class="filter-tab" data-filter="vegetable" onclick="filterProducts('vegetable',this)">Vegetables <span class="tab-count" id="countVeg"></span></button>
+      <button type="button" class="filter-tab" data-filter="fruit" onclick="filterProducts('fruit',this)">Fruits <span class="tab-count" id="countFruit"></span></button>
+      <button type="button" class="filter-tab" data-filter="herb" onclick="filterProducts('herb',this)">Herbs &amp; Spices <span class="tab-count" id="countHerb"></span></button>
+    </div>
+    <label class="product-search" aria-label="Search products">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="search" id="productSearchInput" placeholder="Search onion, tomato, slices…" oninput="searchProducts(this.value)">
+    </label>
   </div>
+
+  <div class="products-meta-bar">
+    <span id="productsResultCount" aria-live="polite">Showing products</span>
+  </div>
+
   <div class="products-full-grid" id="productsGrid"></div>
+  <div class="products-empty" id="productsEmpty" hidden>
+    <h3>No matching products found</h3>
+    <p>Try clearing your search or choosing another category.</p>
+    <button type="button" class="btn-primary" onclick="resetProductFilters()">Show All Products</button>
+  </div>
+</div>
+
+<!-- Product Quick-View Lightbox -->
+<div class="prod-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle" hidden>
+  <div class="prod-modal-backdrop" onclick="closeProductModal()"></div>
+  <div class="prod-modal-dialog" role="document">
+    <button type="button" class="prod-modal-close" aria-label="Close product preview" onclick="closeProductModal()">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="prod-modal-media">
+      <img id="modalProductImg" src="" alt="" width="600" height="800">
+      <span class="prod-form-badge prod-form-badge--modal" id="modalActiveFormBadge"></span>
+    </div>
+    <div class="prod-modal-info">
+      <span class="prod-modal-cat" id="modalProductCat"></span>
+      <h2 id="modalProductTitle"></h2>
+      <p class="prod-modal-use" id="modalProductApp"></p>
+      <div class="prod-modal-section">
+        <span class="prod-card-label">Available Forms</span>
+        <div class="forms-list forms-list--modal" id="modalProductForms"></div>
+      </div>
+      <div class="prod-modal-section">
+        <span class="prod-card-label">Pack Sizes</span>
+        <div class="modal-pack-chips">
+          <span>200g</span><span>1 Kg</span><span>2 Kg</span><span>5 Kg</span><span class="is-export">25 Kg Export</span>
+        </div>
+      </div>
+      <div class="prod-modal-actions">
+        <a class="btn-primary" id="modalQuoteBtn" href="contact.html">Request Quote / Sample →</a>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- Packaging -->
@@ -240,53 +139,9 @@
 </div>
 </main>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <div class="logo-text">Ridhee Agritech</div>
-      <div class="logo-sub">Agro Food Processing &amp; Dehydration Unit</div>
-      <p>Pure, natural, preservative-free dehydrated produce from Gujarat.</p>
-      <div class="footer-social">
-        <a href="https://www.instagram.com/ridheeagritech?fqnt=bHd6NmZ0ZnVpbHBy" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on Instagram">
-          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-          </svg>
-        </a>
-        <a href="https://www.linkedin.com/in/ridhee-agritech-71b874409/" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on LinkedIn">
-          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-            <rect x="2" y="9" width="4" height="12"/>
-            <circle cx="4" cy="4" r="2"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-    <div class="footer-col"><h2>Pages</h2><ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="products.html">Products</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul></div>
-    <div class="footer-col"><h2>Contact</h2><ul>
-      <li><span>274-B, GIDC, Anjar-Kachchh</span></li>
-      <li><a href="tel:+918460042769">+91 8460042769</a></li>
-      <li><a href="mailto:ridheeagritech@zohomail.in">ridheeagritech@zohomail.in</a></li>
-    </ul></div>
-    <div class="footer-col"><h2>Quick Links</h2><ul>
-      <li><a href="certifications.html">Certifications</a></li>
-      <li><a href="feedback.html">Feedback</a></li>
-      <li><a href="contact.html">Get Quote</a></li>
-    </ul></div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 <span class="footer-gold">Ridhee Agritech</span>. All Rights Reserved.</span>
-    <span>Anjar-Kachchh, Gujarat</span>
-  </div>
-</footer>
+<div id="site-footer"></div>
+<script src="footer.js?v=2"></script>
 
-<script src="nav.js?v=4" defer></script>
+<script src="nav.js?v=19" defer></script>
 </body>
 </html>

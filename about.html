@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=28">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T6XM7NRE"></script>
 <script>
@@ -34,175 +34,178 @@
 </head>
 <body>
 
-<!-- Mobile Menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" onclick="closeMobile()">Home</a>
-  <a href="about.html" onclick="closeMobile()">About</a>
-  <a href="products.html" onclick="closeMobile()">Products</a>
-  <a href="certifications.html" onclick="closeMobile()">Certifications</a>
-  <a href="feedback.html" onclick="closeMobile()">Feedback</a>
-  <a href="contact.html" onclick="closeMobile()">Contact</a>
-</div>
-
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="index.html">
-    <div class="nav-logo-icon">
-      <img src="product_images/opt/ridhee_logo2.webp" alt="Ridhee Agritech Logo" width="160" height="155" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
-    </div>
-    <div>
-      <span class="nav-logo-text">Ridhee Agritech</span>
-      <span class="nav-logo-sub">Agro Food Processing</span>
-    </div>
-  </a>
-  <ul class="nav-links">
-    <li><a href="index.html" data-page="index.html">Home</a></li>
-    <li><a href="about.html" data-page="about.html">About</a></li>
-    <li><a href="products.html" data-page="products.html">Products</a></li>
-    <li><a href="certifications.html" data-page="certifications.html">Certifications</a></li>
-    <li><a href="feedback.html" data-page="feedback.html">Feedback</a></li>
-    <li><a href="contact.html" data-page="contact.html">Contact</a></li>
-  </ul>
-  <a class="nav-cta" href="contact.html">Get Quote</a>
-  <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobile()">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<div id="site-header"></div>
+<script src="header.js?v=1"></script>
 
 <main>
 <!-- ══════════════ ABOUT HERO ══════════════ -->
-<div class="about-hero">
-  <div style="max-width:1200px;margin:0 auto">
-    <div class="section-label">Our Story</div>
-    <h1 class="section-title" style="max-width:600px">Rooted in Gujarat,<br><em style="color:var(--gold-light)">Serving the World</em></h1>
-    <p>Ridhee Agritech is a professionally managed agro-processing &amp; dehydration unit based in Anjar-Kachchh, Gujarat. We specialise in high-quality dehydrated fruits, vegetables, herbs and customised food ingredients for domestic and global markets.</p>
+<div class="about-hero-v2">
+  <div class="about-hero-left">
+    <div class="section-label">About Ridhee Agritech</div>
+    <h1 class="about-hero-title">Rooted in Gujarat, <em>Serving the World</em></h1>
+    <div class="about-hero-rule" aria-hidden="true"></div>
+    <p class="about-hero-sub">A food-grade dehydration and agro-processing unit in Anjar–Kachchh, supplying pure, preservative-free vegetables, fruits, and herbs to domestic and global markets.</p>
   </div>
 </div>
 
-<!-- Who We Are -->
-<section>
-  <div class="about-grid">
-    <div class="about-text">
+<!-- ══════════════ WHO WE ARE ══════════════ -->
+<section class="about-who">
+  <div class="about-who-grid">
+    <div class="about-who-copy">
       <div class="section-label">Who We Are</div>
       <h2 class="section-title">Built on <em>Purity</em><br>&amp; Precision</h2>
       <div class="divider"></div>
-      <p>We combine advanced hot-air and low-temperature dehydration technology with strict hygiene standards and consistent sourcing to deliver reliable, natural, shelf-stable products that meet the needs of the modern food industry.</p>
-      <p>From cleaning and grading to pulverising, milling, blending and customised formulations — every step of our process is designed to preserve the natural goodness of the raw ingredient without any additives or preservatives.</p>
-      <ul class="strength-list">
-        <li>Advanced hot-air &amp; low temperature dehydration technology</li>
-        <li>Controlled moisture &amp; microbial standards for every batch</li>
-        <li>Custom cuts, grades, mesh sizes &amp; private-label supply</li>
-        <li>Bulk, OEM &amp; export-ready packaging options</li>
-        <li>Traceable sourcing from approved farms</li>
-        <li>Food-grade SS 304 machinery throughout the facility</li>
-      </ul>
+      <p>We combine advanced hot-air and low-temperature dehydration technology with strict hygiene standards and consistent farm sourcing to deliver reliable, natural, shelf-stable ingredients for the modern food industry.</p>
+      <p>From multi-stage washing and grading to pulverising, precision milling, blending and private-label packaging — every batch is engineered to preserve natural colour, aroma and nutrition without additives or preservatives.</p>
+      <div class="about-who-links">
+        <a class="cert-marquee-link" href="certifications.html">View Certifications &amp; Specs →</a>
+        <a class="cert-marquee-link" href="our-brand.html">Discover AVIRAA →</a>
+      </div>
     </div>
-    <div class="about-visual-grid">
-      <div class="about-box"><div class="num">20+</div><div class="label">Products</div></div>
-      <div class="about-box"><div class="num">0</div><div class="label">Preservatives</div></div>
-      <div class="about-box"><div class="num">4–8%</div><div class="label">Moisture Target</div></div>
-      <div class="about-box"><div class="num">Upto 18mo</div><div class="label">Shelf Life</div></div>
+
+    <div class="about-strength-grid">
+      <div class="about-strength-card">
+        <div class="about-strength-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </div>
+        <h3>Controlled Dehydration</h3>
+        <p>Hot-air &amp; low-temperature drying locks in natural colour and aroma.</p>
+      </div>
+      <div class="about-strength-card">
+        <div class="about-strength-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <h3>Batch QC Standards</h3>
+        <p>Controlled moisture (4–8%), microbial &amp; residue testing per batch.</p>
+      </div>
+      <div class="about-strength-card">
+        <div class="about-strength-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </div>
+        <h3>Custom Cuts &amp; Mesh</h3>
+        <p>Powder (50–300 mesh), flakes, granules &amp; slices tailored to spec.</p>
+      </div>
+      <div class="about-strength-card">
+        <div class="about-strength-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        </div>
+        <h3>Bulk &amp; OEM Supply</h3>
+        <p>Moisture-barrier packs from 200g retail to 25kg export bags.</p>
+      </div>
+      <div class="about-strength-card">
+        <div class="about-strength-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        </div>
+        <h3>Traceable Sourcing</h3>
+        <p>Procured directly from approved farms with documented trails.</p>
+      </div>
+      <div class="about-strength-card">
+        <div class="about-strength-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        </div>
+        <h3>SS 304 Machinery</h3>
+        <p>Food-grade stainless steel contact parts across the entire line.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Capabilities -->
-<div style="background:var(--cream-dark);padding:80px 0">
-  <section style="padding:0 60px;max-width:1200px;margin:0 auto">
-    <div class="section-label">Our Capabilities</div>
-    <h2 class="section-title">Multi-Product <em>Agro Processing</em></h2>
-    <div class="divider"></div>
-    <div class="cap-grid">
-
-      <div class="cap-card">
-        <div class="cap-icon" aria-hidden="true">◈</div>
-        <h3 class="cap-title">Cleaning &amp; Grading</h3>
-        <p class="cap-desc">Every raw material goes through a rigorous multi-stage cleaning process — washing, air-cleaning and manual inspection — before being graded by size, colour and quality. Only the best-grade produce moves forward to processing, ensuring each batch meets our strict standards for purity, consistency and buyer specifications.</p>
+<!-- ══════════════ PROCESSING JOURNEY / CAPABILITIES ══════════════ -->
+<div class="about-process-wrap">
+  <section class="about-process-inner">
+    <div class="about-process-head">
+      <div>
+        <div class="section-label">Our Capabilities</div>
+        <h2 class="section-title">Multi-Product <em>Agro Processing</em></h2>
+        <div class="divider"></div>
       </div>
+      <p>Every stage runs under disciplined hygiene and calibration to guarantee consistent quality across domestic and export shipments.</p>
+    </div>
 
-      <div class="cap-card">
-        <div class="cap-icon" aria-hidden="true">♨</div>
-        <h3 class="cap-title">Drying &amp; Dehydration</h3>
-        <p class="cap-desc">We use advanced hot-air and low-temperature dehydration technology to gently remove moisture from fresh fruits, vegetables and herbs. Our process preserves natural colour, aroma and nutritional value while achieving a consistent moisture level of 4–8%, ensuring a shelf life of up to 18 months without any preservatives.</p>
-      </div>
-
-      <div class="cap-card">
-        <div class="cap-icon" aria-hidden="true">❋</div>
-        <h3 class="cap-title">Pulverising &amp; Milling</h3>
-        <p class="cap-desc">Our in-house milling facility produces powders in a wide mesh range of 50 to 300 mesh, fully customisable to buyer requirements. Whether you need a coarse granule for seasoning blends or an ultra-fine powder for nutraceutical capsules, we calibrate our pulverising equipment precisely to match your formulation needs.</p>
-      </div>
-
+    <div class="about-process-grid">
+      <article class="process-step-card">
+        <span class="process-num">01</span>
+        <h3>Cleaning &amp; Grading</h3>
+        <p>Multi-stage washing, air-cleaning and manual inspection grade produce by size, colour and soundness — ensuring only top-grade raw material enters dehydration.</p>
+      </article>
+      <article class="process-step-card">
+        <span class="process-num">02</span>
+        <h3>Drying &amp; Dehydration</h3>
+        <p>Controlled hot-air and low-temperature dehydration preserves natural pigment, aroma and nutrition while reaching a stable 4–8% moisture level with zero preservatives.</p>
+      </article>
+      <article class="process-step-card">
+        <span class="process-num">03</span>
+        <h3>Pulverising &amp; Milling</h3>
+        <p>In-house SS 304 milling delivers 50–300 mesh powders, coarse granules and custom cuts calibrated precisely to seasoning, bakery or nutraceutical specifications.</p>
+      </article>
+      <article class="process-step-card">
+        <span class="process-num">04</span>
+        <h3>Packaging &amp; Dispatch</h3>
+        <p>Airtight multi-layer laminated pouches and food-grade bulk bags (200g to 25kg) protect freshness for up to 18 months — ready for private-label or export logistics.</p>
+      </article>
     </div>
   </section>
 </div>
 
-<!-- Team -->
-<section>
-  <div class="section-label">Leadership</div>
-  <h2 class="section-title">Meet the <em>Founders</em></h2>
-  <div class="divider"></div>
-  <div class="team-grid" style="margin-top:40px">
-    <div class="team-card">
-      <div class="team-avatar"><span>KM</span></div>
-      <h3>Karan Makani</h3>
-      <p>Co-Founder &amp; Operations</p>
-    </div>
-    <div class="team-card">
-      <div class="team-avatar"><span>HT</span></div>
-      <h3>Hiten Thacker</h3>
-      <p>Co-Founder &amp; Director</p>
-    </div>
+<!-- ══════════════ INDUSTRIES WE SERVE ══════════════ -->
+<section class="about-industries">
+  <div class="about-industries-head">
+    <div class="section-label">Who We Supply</div>
+    <h2 class="section-title">Industries <em>We Serve</em></h2>
+    <div class="divider" style="margin:18px auto 0"></div>
+  </div>
+  <div class="about-industries-row">
+    <div class="industry-pill">Food &amp; Beverage Manufacturers</div>
+    <div class="industry-pill">Spice &amp; Seasoning Brands</div>
+    <div class="industry-pill">Ready-to-Eat &amp; Ready-to-Cook</div>
+    <div class="industry-pill">Nutraceutical &amp; Ayurvedic Brands</div>
+    <div class="industry-pill">Exporters, Traders &amp; Wholesalers</div>
   </div>
 </section>
-</main>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <div class="logo-text">Ridhee Agritech</div>
-      <div class="logo-sub">Agro Food Processing &amp; Dehydration Unit</div>
-      <p>Pure, natural, preservative-free dehydrated produce from Gujarat.</p>
-      <div class="footer-social">
-        <a href="https://www.instagram.com/ridheeagritech?fqnt=bHd6NmZ0ZnVpbHBy" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on Instagram">
-          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-          </svg>
-        </a>
-        <a href="https://www.linkedin.com/in/ridhee-agritech-71b874409/" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on LinkedIn">
-          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-            <rect x="2" y="9" width="4" height="12"/>
-            <circle cx="4" cy="4" r="2"/>
-          </svg>
-        </a>
+<!-- ══════════════ LEADERSHIP ══════════════ -->
+<div class="about-team-wrap">
+  <section class="about-team-inner">
+    <div class="section-label">Leadership</div>
+    <h2 class="section-title">Meet the <em>Founders</em></h2>
+    <div class="divider"></div>
+    <div class="founders-grid">
+      <div class="founder-card">
+        <div class="founder-avatar" aria-hidden="true">KM</div>
+        <div class="founder-info">
+          <span class="founder-role">Co-Founder &amp; Operations</span>
+          <h3>Karan Makani</h3>
+          <p>Oversees farm procurement, production workflows, dehydration quality controls, and timely fulfillment across bulk and custom orders.</p>
+        </div>
+      </div>
+      <div class="founder-card">
+        <div class="founder-avatar" aria-hidden="true">HT</div>
+        <div class="founder-info">
+          <span class="founder-role">Co-Founder &amp; Director</span>
+          <h3>Hiten Thacker</h3>
+          <p>Leads strategic partnerships, compliance readiness, export development, and long-term growth for both Ridhee Agritech and AVIRAA.</p>
+        </div>
       </div>
     </div>
-    <div class="footer-col"><h2>Pages</h2><ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="products.html">Products</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul></div>
-    <div class="footer-col"><h2>Contact</h2><ul>
-      <li><span>274-B, GIDC, Anjar-Kachchh</span></li>
-      <li><a href="tel:+918460042769">+91 8460042769</a></li>
-      <li><a href="mailto:ridheeagritech@zohomail.in">ridheeagritech@zohomail.in</a></li>
-    </ul></div>
-    <div class="footer-col"><h2>Quick Links</h2><ul>
-      <li><a href="certifications.html">Certifications</a></li>
-      <li><a href="feedback.html">Feedback</a></li>
-      <li><a href="contact.html">Get Quote</a></li>
-    </ul></div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 <span class="footer-gold">Ridhee Agritech</span>. All Rights Reserved.</span>
-    <span>Anjar-Kachchh, Gujarat</span>
-  </div>
-</footer>
 
-<script src="nav.js?v=3" defer></script>
+    <div class="about-cta-banner">
+      <div>
+        <span class="section-label" style="color:var(--gold-light)">Work With Ridhee Agritech</span>
+        <h2>Ready for Consistent, <em>Natural</em> Supply?</h2>
+        <p>Request product samples, custom mesh specifications or factory-direct bulk pricing today.</p>
+      </div>
+      <div class="about-cta-btns">
+        <a class="btn-primary" href="contact.html">Request Quote</a>
+        <a class="btn-outline" href="products.html">Browse Catalogue</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<div id="site-footer"></div>
+<script src="footer.js?v=2"></script>
+
+<script src="nav.js?v=19" defer></script>
 </body>
 </html>

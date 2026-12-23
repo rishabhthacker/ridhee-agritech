@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=28">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T6XM7NRE"></script>
 <script>
@@ -34,97 +34,245 @@
 </head>
 <body>
 
-<!-- Mobile Menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" onclick="closeMobile()">Home</a>
-  <a href="about.html" onclick="closeMobile()">About</a>
-  <a href="products.html" onclick="closeMobile()">Products</a>
-  <a href="certifications.html" onclick="closeMobile()">Certifications</a>
-  <a href="feedback.html" onclick="closeMobile()">Feedback</a>
-  <a href="contact.html" onclick="closeMobile()">Contact</a>
-</div>
-
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="index.html">
-    <div class="nav-logo-icon">
-      <img src="product_images/opt/ridhee_logo2.webp" alt="Ridhee Agritech Logo" width="160" height="155" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
-    </div>
-    <div>
-      <span class="nav-logo-text">Ridhee Agritech</span>
-      <span class="nav-logo-sub">Agro Food Processing</span>
-    </div>
-  </a>
-  <ul class="nav-links">
-    <li><a href="index.html" data-page="index.html">Home</a></li>
-    <li><a href="about.html" data-page="about.html">About</a></li>
-    <li><a href="products.html" data-page="products.html">Products</a></li>
-    <li><a href="certifications.html" data-page="certifications.html">Certifications</a></li>
-    <li><a href="feedback.html" data-page="feedback.html">Feedback</a></li>
-    <li><a href="contact.html" data-page="contact.html">Contact</a></li>
-  </ul>
-  <a class="nav-cta" href="contact.html">Get Quote</a>
-  <button type="button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobile()">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<div id="site-header"></div>
+<script src="header.js?v=1"></script>
 
 <main>
 <!-- ══════════════ FEEDBACK HERO ══════════════ -->
-<div class="feedback-hero">
-  <div style="max-width:1200px;margin:0 auto">
-    <div class="section-label">Share Your Experience</div>
-    <h1 class="section-title" style="color:var(--cream)">Leave a <em style="color:var(--gold-light)">Review</em></h1>
-    <p class="feedback-hero-sub" style="color:var(--cream)">Your feedback helps us improve and helps other buyers make informed decisions.</p>
+<div class="about-hero-v2">
+  <div class="about-hero-left">
+    <div class="section-label">Client Feedback</div>
+    <h1 class="about-hero-title">Share Your <em>Experience</em></h1>
+    <div class="about-hero-rule" aria-hidden="true"></div>
+    <p class="about-hero-sub">Your review helps us continually sharpen product quality, packaging, and service for domestic and global buyers.</p>
   </div>
 </div>
 
-<!-- ══════════════ FEEDBACK FORM ══════════════ -->
-<div class="feedback-form-section">
-  <div class="feedback-form-wrap">
-    <div id="feedbackFormWrap">
-      <div class="form-group">
-        <label for="fb_name">Your Name</label>
-        <input type="text" id="fb_name" placeholder="e.g. Rajesh Kumar">
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label for="fb_company">Your Company</label>
-          <input type="text" id="fb_company" placeholder="Company name">
+<!-- ══════════════ FEEDBACK LAYOUT ══════════════ -->
+<div class="fb-section-v2">
+  <div class="fb-layout-v2">
+    <aside class="fb-aside">
+      <span class="section-label">Why It Matters</span>
+      <h2 class="fb-aside-title">Built Through <em>Honest</em> Partnerships</h2>
+      <p class="fb-aside-text">Whether you sourced a trial sample, bulk export shipment, or AVIRAA retail jar — tell us how our ingredients performed in your kitchen or formulation.</p>
+
+      <div class="fb-pillar-list">
+        <div class="fb-pillar">
+          <div class="fb-pillar-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <div>
+            <strong>Product Quality</strong>
+            <span>Flavour, colour, aroma &amp; mesh consistency.</span>
+          </div>
         </div>
-        <div class="form-group">
-          <label for="fb_product">Product Used</label>
-          <input type="text" id="fb_product" placeholder="e.g. Onion Powder">
+        <div class="fb-pillar">
+          <div class="fb-pillar-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <div>
+            <strong>Packaging &amp; Delivery</strong>
+            <span>Airtight sealing and on-time dispatch.</span>
+          </div>
+        </div>
+        <div class="fb-pillar">
+          <div class="fb-pillar-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div>
+            <strong>Responsive Support</strong>
+            <span>Custom cuts, OEM specs &amp; buyer communication.</span>
+          </div>
         </div>
       </div>
 
-      <div class="form-group">
-        <label for="fb_review">Your Review</label>
-        <textarea id="fb_review" rows="5" placeholder="Tell us about your experience with our product and service…"></textarea>
+      <div class="fb-support-note">
+        <span>Need help with an active order?</span>
+        <a href="contact.html">Contact Our Team →</a>
       </div>
-      <button type="button" class="feedback-submit" id="feedbackSubmitBtn" onclick="submitFeedback()">Submit Review</button>
-    </div>
-    <div id="feedbackSuccess" style="display:none;text-align:center;padding:60px 0">
-      <div style="font-size:3rem;margin-bottom:12px" aria-hidden="true">🎉</div>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--green-deep)">Thank You!</h2>
-      <p style="color:var(--text-light);margin-top:8px">Your review has been received. We appreciate your feedback.</p>
+    </aside>
+
+    <div class="fb-card-v2">
+      <div id="feedbackFormWrap">
+        <div class="fb-card-head">
+          <h2>Write a Review</h2>
+          <p>Takes less than a minute — fields marked <strong>*</strong> are required.</p>
+        </div>
+
+        <div class="fb-alert" id="feedbackAlert" role="alert" hidden></div>
+
+        <div class="form-group" id="fg_fb_rating">
+          <label>Overall Rating <span class="req">*</span></label>
+          <div class="star-rating star-rating--v2" role="group" aria-label="Select star rating">
+            <button type="button" class="star-btn" aria-label="1 star" onclick="selectFbRating(1)">★</button>
+            <button type="button" class="star-btn" aria-label="2 stars" onclick="selectFbRating(2)">★</button>
+            <button type="button" class="star-btn" aria-label="3 stars" onclick="selectFbRating(3)">★</button>
+            <button type="button" class="star-btn" aria-label="4 stars" onclick="selectFbRating(4)">★</button>
+            <button type="button" class="star-btn" aria-label="5 stars" onclick="selectFbRating(5)">★</button>
+          </div>
+          <span class="field-error" id="err_fb_rating" role="alert" hidden></span>
+        </div>
+
+        <div class="form-group" id="fg_fb_name">
+          <label for="fb_name">Your Name <span class="req">*</span></label>
+          <input type="text" id="fb_name" placeholder="e.g. Rajesh Kumar" maxlength="80" autocomplete="name" aria-describedby="err_fb_name" required>
+          <span class="field-error" id="err_fb_name" role="alert" hidden></span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group" id="fg_fb_company">
+            <label for="fb_company">Company / Organization</label>
+            <input type="text" id="fb_company" placeholder="Company name" maxlength="100" autocomplete="organization" aria-describedby="err_fb_company">
+            <span class="field-error" id="err_fb_company" role="alert" hidden></span>
+          </div>
+          <div class="form-group" id="fg_fb_product">
+            <label for="fb_product">Product Used</label>
+            <input type="text" id="fb_product" placeholder="e.g. Pink Onion Powder" maxlength="100" aria-describedby="err_fb_product">
+            <span class="field-error" id="err_fb_product" role="alert" hidden></span>
+          </div>
+        </div>
+
+        <div class="form-group" id="fg_fb_review">
+          <div class="label-row">
+            <label for="fb_review">Your Review <span class="req">*</span></label>
+            <span class="char-count" id="fb_review_count">0 / 1000</span>
+          </div>
+          <textarea id="fb_review" rows="5" maxlength="1000" placeholder="Tell us about product quality, aroma, packaging, or our service…" aria-describedby="err_fb_review" required></textarea>
+          <span class="field-error" id="err_fb_review" role="alert" hidden></span>
+        </div>
+
+        <button type="button" class="form-submit-v2" id="feedbackSubmitBtn" onclick="submitFeedback()">Submit Review →</button>
+      </div>
+
+      <div class="form-success-v2" id="feedbackSuccess" hidden>
+        <div class="success-badge" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2>Thank You for Your Review!</h2>
+        <p>Your feedback has been received. We truly appreciate your time and partnership with Ridhee Agritech.</p>
+        <a class="btn-primary" href="products.html">Explore Products</a>
+      </div>
     </div>
   </div>
 </div>
 
 <script>
+const FB_NAME_RE = /^[A-Za-z][A-Za-z\s.'-]{1,79}$/;
+let fbRatingValue = 0;
+
+function showFeedbackAlert(msg) {
+  const el = document.getElementById('feedbackAlert');
+  if (!el) return;
+  el.textContent = msg;
+  el.hidden = false;
+}
+
+function setFieldState(groupId, errId, inputId, errorMsg, hasValue) {
+  const group = document.getElementById(groupId);
+  const errEl = document.getElementById(errId);
+  const input = inputId ? document.getElementById(inputId) : null;
+  if (group) {
+    group.classList.toggle('has-error', Boolean(errorMsg));
+    group.classList.toggle('is-valid', !errorMsg && Boolean(hasValue));
+  }
+  if (errEl) {
+    errEl.textContent = errorMsg || '';
+    errEl.hidden = !errorMsg;
+  }
+  if (input) {
+    input.setAttribute('aria-invalid', errorMsg ? 'true' : 'false');
+  }
+  return !errorMsg;
+}
+
+function selectFbRating(val) {
+  fbRatingValue = val;
+  if (typeof setRating === 'function') {
+    setRating(val);
+  } else {
+    window._selectedRating = val + ' / 5 stars';
+    document.querySelectorAll('.star-btn').forEach((btn, i) => btn.classList.toggle('lit', i < val));
+  }
+  setFieldState('fg_fb_rating', 'err_fb_rating', null, '', true);
+}
+
+function validateFbField(id) {
+  if (id === 'rating') {
+    const msg = fbRatingValue < 1 ? 'Please select a star rating (1 to 5).' : '';
+    return setFieldState('fg_fb_rating', 'err_fb_rating', null, msg, fbRatingValue >= 1);
+  }
+  const el = document.getElementById(id);
+  if (!el) return true;
+  const val = el.value.trim();
+  let msg = '';
+  if (id === 'fb_name') {
+    if (!val) msg = 'Please enter your name.';
+    else if (val.length < 2) msg = 'Name must be at least 2 characters.';
+    else if (!FB_NAME_RE.test(val)) msg = 'Please enter a valid name (letters and spaces only).';
+  } else if (id === 'fb_company' && val && val.length < 2) {
+    msg = 'Company name must be at least 2 characters.';
+  } else if (id === 'fb_product' && val && val.length < 2) {
+    msg = 'Product name must be at least 2 characters.';
+  } else if (id === 'fb_review') {
+    if (!val) msg = 'Please share your review before submitting.';
+    else if (val.length < 15) msg = `Please write at least 15 characters (${15 - val.length} more needed).`;
+    else if (val.length > 1000) msg = 'Review must be 1000 characters or fewer.';
+  }
+  return setFieldState('fg_' + id, 'err_' + id, id, msg, val.length > 0);
+}
+
+function updateFbCount() {
+  const ta = document.getElementById('fb_review');
+  const counter = document.getElementById('fb_review_count');
+  if (!ta || !counter) return;
+  const len = ta.value.length;
+  counter.textContent = `${len} / 1000`;
+  counter.classList.toggle('is-over', len > 1000);
+}
+
+['fb_name', 'fb_company', 'fb_product', 'fb_review'].forEach(id => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('blur', () => {
+    if (el.value.trim() || id === 'fb_name' || id === 'fb_review') validateFbField(id);
+  });
+  el.addEventListener('input', () => {
+    if (id === 'fb_review') updateFbCount();
+    const grp = document.getElementById('fg_' + id);
+    if (grp && (grp.classList.contains('has-error') || grp.classList.contains('is-valid'))) {
+      validateFbField(id);
+    }
+  });
+});
+
 async function submitFeedback() {
   const ACCESS_KEY = '5b328f8c-7610-488b-b23c-9617efb01000';
+  const alertEl = document.getElementById('feedbackAlert');
+  if (alertEl) alertEl.hidden = true;
+
+  const checks = [
+    { ok: validateFbField('rating'), focus: null },
+    { ok: validateFbField('fb_name'), focus: 'fb_name' },
+    { ok: validateFbField('fb_company'), focus: 'fb_company' },
+    { ok: validateFbField('fb_product'), focus: 'fb_product' },
+    { ok: validateFbField('fb_review'), focus: 'fb_review' },
+  ];
+  const firstBad = checks.find(c => !c.ok);
+  if (firstBad) {
+    showFeedbackAlert('Please fix the highlighted fields before submitting your review.');
+    if (firstBad.focus) {
+      document.getElementById(firstBad.focus).focus();
+    } else {
+      document.getElementById('fg_fb_rating').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    return;
+  }
 
   const name    = document.getElementById('fb_name').value.trim();
   const company = document.getElementById('fb_company').value.trim();
   const product = document.getElementById('fb_product').value.trim();
   const review  = document.getElementById('fb_review').value.trim();
-
-  if (!name || !review) {
-    alert('Please fill in your Name and Review.');
-    return;
-  }
+  const rating  = window._selectedRating || (fbRatingValue + ' / 5 stars');
 
   const btn = document.getElementById('feedbackSubmitBtn');
   btn.textContent = 'Sending…';
@@ -136,6 +284,7 @@ async function submitFeedback() {
     name: name,
     company: company || '(not provided)',
     product: product || '(not specified)',
+    rating: rating,
     review: review,
     from_name: 'Ridhee Agritech Website'
   };
@@ -152,68 +301,24 @@ async function submitFeedback() {
         gtag('event', 'submit_feedback', { event_category: 'engagement', product: product || 'unspecified' });
       }
       document.getElementById('feedbackFormWrap').style.display = 'none';
-      document.getElementById('feedbackSuccess').style.display  = 'block';
+      document.getElementById('feedbackSuccess').hidden = false;
     } else {
-      alert('Something went wrong. Please try again or contact us directly.');
-      btn.textContent = 'Submit Review';
+      showFeedbackAlert('Something went wrong. Please try again or email us directly.');
+      btn.textContent = 'Submit Review →';
       btn.disabled = false;
     }
   } catch (err) {
-    alert('Network error. Please try again.');
-    btn.textContent = 'Submit Review';
+    showFeedbackAlert('Network error. Please check your connection and try again.');
+    btn.textContent = 'Submit Review →';
     btn.disabled = false;
   }
 }
 </script>
 </main>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <div class="logo-text">Ridhee Agritech</div>
-      <div class="logo-sub">Agro Food Processing &amp; Dehydration Unit</div>
-      <p>Pure, natural, preservative-free dehydrated produce from Gujarat.</p>
-      <div class="footer-social">
-        <a href="https://www.instagram.com/ridheeagritech?fqnt=bHd6NmZ0ZnVpbHBy" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on Instagram">
-          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-          </svg>
-        </a>
-        <a href="https://www.linkedin.com/in/ridhee-agritech-71b874409/" target="_blank" rel="noopener noreferrer" aria-label="Ridhee Agritech on LinkedIn">
-          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-            <rect x="2" y="9" width="4" height="12"/>
-            <circle cx="4" cy="4" r="2"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-    <div class="footer-col"><h2>Pages</h2><ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="products.html">Products</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul></div>
-    <div class="footer-col"><h2>Contact</h2><ul>
-      <li><span>274-B, GIDC, Anjar-Kachchh</span></li>
-      <li><a href="tel:+918460042769">+91 8460042769</a></li>
-      <li><a href="mailto:ridheeagritech@zohomail.in">ridheeagritech@zohomail.in</a></li>
-    </ul></div>
-    <div class="footer-col"><h2>Quick Links</h2><ul>
-      <li><a href="certifications.html">Certifications</a></li>
-      <li><a href="feedback.html">Feedback</a></li>
-      <li><a href="contact.html">Get Quote</a></li>
-    </ul></div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 <span class="footer-gold">Ridhee Agritech</span>. All Rights Reserved.</span>
-    <span>Anjar-Kachchh, Gujarat</span>
-  </div>
-</footer>
+<div id="site-footer"></div>
+<script src="footer.js?v=2"></script>
 
-<script src="nav.js?v=3" defer></script>
+<script src="nav.js?v=19" defer></script>
 </body>
 </html>
