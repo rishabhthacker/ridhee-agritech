@@ -2608,6 +2608,25 @@ a.contact-card-v2:hover {
   aspect-ratio: 1 / 1;
   padding: 16px;
 }
+.brand-story-visual--group {
+  padding: 0 0 24px 0;
+}
+.brand-story-frame--group {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  background: var(--cream-dark);
+  border: 1px solid rgba(201,151,58,0.3);
+  box-shadow: 0 22px 48px rgba(30,58,47,0.14);
+}
+.brand-story-frame--group img {
+  object-fit: cover;
+  object-position: center;
+}
+.brand-story-seal--group {
+  left: 22px;
+  bottom: 0;
+}
 .brand-story-frame--accent {
   position: absolute;
   right: 0;
@@ -2733,6 +2752,7 @@ a.contact-card-v2:hover {
   .brand-hero-strip div:nth-child(4) { border-top: 1px solid rgba(201,151,58,0.18); }
   .brand-stat-grid { grid-template-columns: 1fr; }
   .brand-story-seal { padding: 10px 14px; left: 10px; bottom: 10px; }
+  .brand-story-seal--group { left: 14px; bottom: 0; }
   .brand-story-seal strong { font-size: 1.1rem; }
   .brand-story-seal span { font-size: 9px; letter-spacing: 1px; }
 }
@@ -2834,6 +2854,209 @@ a.contact-card-v2:hover {
 }
 @media (max-width: 600px) {
   .brand-grid { grid-template-columns: 1fr; }
+}
+
+/* ─── AVIRAA ENQUIRY PREVIEW MODAL ─── */
+.aviraa-modal-dialog {
+  max-width: 920px;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+}
+.aviraa-modal-media {
+  background: var(--white);
+  padding: 20px;
+  border-right: 1px solid var(--cream-dark);
+}
+.aviraa-modal-media img {
+  object-fit: contain;
+  max-height: 440px;
+  border-radius: 12px;
+}
+.aviraa-modal-media img.is-group {
+  object-fit: cover;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-height: 420px;
+}
+.aviraa-modal-info {
+  padding: 28px 28px 26px;
+  gap: 10px;
+  justify-content: center;
+}
+#aviraaEnquiryForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.aviraa-size-section {
+  padding-top: 8px;
+  border-top: 1px solid var(--cream-dark);
+}
+.aviraa-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.aviraa-req {
+  color: #B44332;
+}
+.aviraa-field-error {
+  margin-top: 4px;
+  font-size: 11.5px;
+  line-height: 1.3;
+  color: #B44332;
+  font-weight: 500;
+}
+.aviraa-field-error[hidden] { display: none; }
+.aviraa-size-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 6px;
+}
+.aviraa-size-chip {
+  padding: 9px 8px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(30,58,47,0.18);
+  background: var(--cream);
+  color: var(--green-deep);
+  font-family: 'Jost', sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, color .18s, transform .15s;
+  white-space: nowrap;
+}
+.aviraa-size-chip:hover {
+  border-color: var(--gold);
+  background: rgba(201,151,58,0.12);
+}
+.aviraa-size-chip.active {
+  background: var(--green-deep);
+  border-color: var(--green-deep);
+  color: var(--gold-light);
+  box-shadow: 0 4px 12px rgba(30,58,47,0.18);
+}
+.aviraa-size-chip:focus-visible,
+.aviraa-input:focus-visible,
+.btn-whatsapp:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.aviraa-custom-wrap {
+  margin-top: 10px;
+}
+.aviraa-custom-wrap[hidden] { display: none; }
+.aviraa-field-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 5px;
+}
+.aviraa-input {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: 1.5px solid rgba(30,58,47,0.2);
+  background: var(--white);
+  color: var(--text-dark);
+  font-family: 'Jost', sans-serif;
+  font-size: 13.5px;
+  transition: border-color .18s, box-shadow .18s;
+}
+.aviraa-input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201,151,58,0.16);
+}
+.aviraa-input.is-invalid {
+  border-color: #B44332;
+  box-shadow: 0 0 0 3px rgba(180,67,50,0.18);
+}
+.aviraa-phone-group {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+.aviraa-country-select {
+  flex: 0 0 auto;
+  width: 86px;
+  padding: 9px 6px;
+  border-radius: 9px;
+  border: 1.5px solid rgba(30,58,47,0.2);
+  background: var(--cream);
+  color: var(--green-deep);
+  font-family: 'Jost', sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color .18s, box-shadow .18s;
+}
+.aviraa-country-select:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201,151,58,0.16);
+}
+.aviraa-phone-group .aviraa-input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.aviraa-modal-actions {
+  margin-top: 4px;
+}
+.btn-whatsapp {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: none;
+  cursor: pointer;
+  background: #1F7A46;
+  color: #FFFFFF;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-family: 'Jost', sans-serif;
+  font-size: 12.5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(31,122,70,0.24);
+  transition: background .2s, transform .18s, box-shadow .2s;
+}
+.btn-whatsapp:hover {
+  background: #186438;
+  transform: translateY(-1px);
+  box-shadow: 0 9px 22px rgba(31,122,70,0.32);
+}
+@media (max-width: 760px) {
+  .aviraa-modal-dialog {
+    display: flex;
+    flex-direction: column;
+  }
+  .aviraa-modal-media {
+    border-right: none;
+    border-bottom: 1px solid var(--cream-dark);
+    padding: 12px;
+  }
+  .aviraa-modal-media img.is-group {
+    width: auto;
+    height: 100%;
+    max-height: 100%;
+    aspect-ratio: 1 / 1;
+  }
+  .aviraa-modal-info {
+    padding: 16px 16px 20px;
+  }
+  .aviraa-size-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .aviraa-form-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ─── CAPABILITY CARDS (about.html only) ─── */
